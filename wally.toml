@@ -1,0 +1,10 @@
+[package]
+name = "kelvintrinhsg/audio-utils"
+version = "0.1.0"
+registry = "https://github.com/UpliftGames/wally-index"
+realm = "shared"
+description = "Audio effects utility – provides composable SoundEffect presets (echo, reverb, pitch-shift, EQ) managed by Trove for easy cleanup."
+license = "MIT"
+
+[dependencies]
+trove = "cody-nelson/trove@0.0.1"
